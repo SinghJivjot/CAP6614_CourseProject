@@ -1,0 +1,2002 @@
+[
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1131.jpg",
+        "problem": "What characteristics can you identify from the irregularity observed in this picture? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Drusen are small yellow deposits that accumulate beneath the retina., C)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., D)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1012.jpg",
+        "problem": "What is the identified abnormality in the provided image? A)Optic nerve atrophy, B)Uveitis, C)Choroidal Neovascularization (CNV), D)Diabetic retinopathy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1303.jpg",
+        "problem": "Which imaging technique is utilized to obtain this image? A)Optical Coherence Tomography (OCT), B)Positron Emission Tomography (PET), C)Electroencephalography (EEG), D)Computed Tomography (CT)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1020.jpg",
+        "problem": "What are the observable characteristics of the abnormality depicted in this image? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The image reveals a corneal ulcer, indicated by the open sore on the cornea., D)The condition is characterized by the accumulation of fluid in the central retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1057.jpg",
+        "problem": "What is the specific abnormality observed in this image? A)Optic Nerve Atrophy, B)Age-related Macular Degeneration (AMD), C)Glaucoma, D)Diabetic Retinopathy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1235.jpg",
+        "problem": "What characteristics can be observed in the abnormality depicted in this picture? A)The abnormality seen is a result of nerve damage in the spinal cord., B)The image displays inflammation in the lungs caused by a respiratory infection., C)The abnormality in the image is a manifestation of arthritis in the joints., D)The image shows signs of damage to the blood vessels in the retina caused by diabetes.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1090.jpg",
+        "problem": "What are some noticeable characteristics of the anomaly captured in this image? A)Macular Hole (MH), B)The abnormality in the image is a manifestation of arthritis in the joints., C)The image displays a skin rash caused by an allergic reaction., D)The abnormality seen is a result of a genetic disorder affecting the liver.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1039.jpg",
+        "problem": "What can you tell me about the abnormality shown in this image? A)The abnormality in the image is a result of retinal detachment., B)The abnormality in the image is due to optic nerve atrophy., C)The image displays an example of normal retinal pigmentation., D)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1239.jpg",
+        "problem": "What are some distinctive characteristics of the abnormality visible in this image? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The condition is characterized by the accumulation of fluid in the central retina., C)The image shows an enlarged optic nerve caused by glaucoma., D)The image reveals a corneal ulcer, indicated by the open sore on the cornea.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1084.jpg",
+        "problem": "What is the precise pathological condition depicted in the provided picture? A)Choroidal Neovascularization (CNV), B)Cataracts, C)Optic nerve atrophy, D)Macular degeneration",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1330.jpg",
+        "problem": "What are some distinguishing characteristics of the anomaly visible in this image? A)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., B)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., C)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., D)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1051.jpg",
+        "problem": "What distinctive features can be identified in the depicted anomaly? A)The image reveals a corneal ulcer, indicated by the open sore on the cornea., B)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., C)The image depicts a cataract, evidenced by the clouding of the lens., D)The condition is characterized by the accumulation of fluid in the central retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-2509453-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1047.jpg",
+        "problem": "What are the distinguishable characteristics of the abnormality observed in this image? A)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., B)Macular holes are small purple rings that encircle the cornea., C)Hemorrhages are black spots that develop on the lens of the eye., D)Exudates are small blue dots that gather around the optic nerve.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1201.jpg",
+        "problem": "What is the name of the specific abnormality depicted in this image? A)Conjunctivitis, B)No abnormality detected (normal), C)Uveitis, D)Retinitis pigmentosa",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1216.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Cataracts, B)Corneal ulcer, C)Retinal detachment, D)Drusen",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1243.jpg",
+        "problem": "What is the medical term for the specific abnormality visible in this image? A)Retinitis pigmentosa, B)Conjunctivitis, C)Diabetic Retinopathy (DR), D)Cataracts",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1019.jpg",
+        "problem": "Which type of imaging modality is employed to capture this image? A)Endoscopy, B)Magnetic Resonance Imaging (MRI), C)Optical Coherence Tomography (OCT), D)Fluoroscopy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1340.jpg",
+        "problem": "What type of imaging technique is utilized for acquiring this image? A)Optical Coherence Tomography (OCT), B)Ultrasound, C)Endoscopy, D)Fluoroscopy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1042.jpg",
+        "problem": "What is the identified abnormality exhibited in this image? A)Glaucoma, B)Macular degeneration, C)Conjunctivitis, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1187.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)Macular Hole (MH), B)The image displays a skin rash caused by an allergic reaction., C)The image displays inflammation in the lungs caused by a respiratory infection., D)The image reveals a fracture in the femur bone.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1313.jpg",
+        "problem": "What distinctive features can be observed in the anomaly depicted in this picture? A)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack., B)The abnormality seen is a result of nerve damage in the spinal cord., C)Macular Hole (MH), D)The abnormality seen is a result of a genetic disorder affecting the liver.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1283.jpg",
+        "problem": "What is the name of the specific abnormality observed in the image? A)Papilledema, B)Optic nerve atrophy, C)Diabetic Macular Edema (DME), D)Cataracts",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1089.jpg",
+        "problem": "What is the precise abnormality indicated in this image? A)Drusen, B)Diabetic retinopathy, C)Conjunctivitis, D)Macular edema",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1122.jpg",
+        "problem": "What is the imaging modality used to capture this image? A)Endoscopy, B)Positron Emission Tomography (PET), C)Optical Coherence Tomography (OCT), D)X-ray",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1111.jpg",
+        "problem": "What are some observable characteristics of the abnormality captured in this image? A)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., B)Exudates are small blue dots that gather around the optic nerve., C)Cysts are large white masses that form on top of the retina., D)Macular holes are small purple rings that encircle the cornea.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1017.jpg",
+        "problem": "What is the medical condition depicted in this picture? A)Cataracts, B)Corneal ulcer, C)Glaucoma, D)Diabetic Retinopathy (DR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1202.jpg",
+        "problem": "What is the exact condition depicted in this picture? A)Glaucoma, B)Diabetic Macular Edema (DME), C)Cataracts, D)Macular hole",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1017.jpg",
+        "problem": "What distinctive features can be observed in the abnormality presented in the photograph regarding the area under the retina? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1077.jpg",
+        "problem": "What is the medical condition depicted in this image? A)Retinal detachment, B)Diabetic Macular Edema (DME), C)Macular hole, D)Cataracts",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1238.jpg",
+        "problem": "What are the distinguishing features of the abnormality seen in this image? A)Cysts are large white masses that form on top of the retina., B)Exudates are small blue dots that gather around the optic nerve., C)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., D)Hemorrhages are black spots that develop on the lens of the eye.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1246.jpg",
+        "problem": "What is the specific condition depicted in this visual representation? A)Color blindness, B)Optic nerve atrophy, C)Glaucoma, D)Diabetic Retinopathy (DR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1193.jpg",
+        "problem": "What are some distinguishing characteristics observed in the abnormality displayed in this image? A)Macular Hole (MH), B)The abnormality in the image is indicative of a tumor in the brain., C)The image shows an abscess in the tonsils due to a bacterial infection., D)The abnormality in the image is a manifestation of arthritis in the joints.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1139.jpg",
+        "problem": "What are some distinguishing features of the anomaly displayed in this image? A)The abnormality in this image is caused by excessive blood flow to the central retina., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The abnormality in this image is due to a deficiency of nutrients in the outer retina.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1325.jpg",
+        "problem": "What is the medical term for the specific abnormality seen in this image? A)Color blindness, B)Diabetic retinopathy, C)Drusen, D)Glaucoma",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1195.jpg",
+        "problem": "What is the name of the abnormality depicted in this image? A)Cataract, B)Age-related Macular Degeneration (AMD), C)Retinal Detachment (RD), D)Glaucoma",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-5674369-3.jpeg",
+        "problem": "What is the term for the specific abnormality illustrated in this image? A)Retinal detachment, B)Cataracts, C)Retinitis pigmentosa, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-9225057-1.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Cataracts, B)Presbyopia, C)Drusen, D)Diabetic retinopathy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1010.jpg",
+        "problem": "What modality of imaging is utilized to produce this image? A)Optical Coherence Tomography (OCT), B)Magnetic Resonance Imaging (MRI), C)Ultrasound, D)Computed Tomography (CT)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1182.jpg",
+        "problem": "What are the identifiable characteristics of the abnormality depicted in this image? A)The image shows an enlarged optic nerve caused by glaucoma., B)The image depicts a cataract, evidenced by the clouding of the lens., C)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., D)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/val/NORMAL/NORMAL-5246808-2.jpeg",
+        "problem": "What is the imaging technique employed to obtain this image? A)Fluoroscopy, B)Optical Coherence Tomography (OCT), C)Ultrasound, D)Nuclear medicine scan",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1095.jpg",
+        "problem": "What is the name of the medical condition illustrated in this image? A)Age-related macular degeneration (AMD), B)Astigmatism, C)Macular Hole (MH), D)Strabismus",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1187.jpg",
+        "problem": "What particular condition is evident in this image? A)Optic neuritis, B)Central Serous Retinopathy (CSR), C)Corneal abrasion, D)Cataracts",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1167.jpg",
+        "problem": "What condition is demonstrated by the abnormality depicted in this image? A)Retinal detachment, B)Corneal ulcer, C)Diabetic Retinopathy (DR), D)Conjunctivitis",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1336.jpg",
+        "problem": "What can you say about the abnormality present in the image? A)The image shows a complete absence of the macula., B)There is a small hole in the macula, which is the central part of the retina., C)The abnormality is characterized by a jagged edge around the macula., D)The abnormality is a result of a detached retina.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1236.jpg",
+        "problem": "Identify the particular anomaly depicted in this image. A)Age-related Macular Degeneration (AMD), B)Optic Nerve Atrophy, C)Cataract, D)Retinal Detachment (RD)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1199.jpg",
+        "problem": "What can be observed about the characteristic features of the anomaly depicted in this image? A)The choroidal neovascularization in the image is actually a normal aging process., B)The image displays an example of normal retinal pigmentation., C)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina., D)The image shows a normal blood vessel pattern within the retina.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1312.jpg",
+        "problem": "What are some discernible characteristics of the abnormality depicted in this image? A)Macular Hole (MH), B)The image indicates a blockage in the urinary tract caused by kidney stones., C)The abnormality in the image is indicative of a tumor in the brain., D)The image reveals a fracture in the femur bone.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1276.jpg",
+        "problem": "What are the characteristics of the abnormality seen in the image? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The image depicts a cataract, evidenced by the clouding of the lens., D)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME).",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1182.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)There is a dark spot in the periphery of the retina., B)There is a small hole in the macula, which is the central part of the retina., C)The abnormality is characterized by a jagged edge around the macula., D)The image shows a complete absence of the macula.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1307.jpg",
+        "problem": "What is the particular anomaly demonstrated in this picture? A)Retinal detachment, B)Glaucoma, C)Corneal ulcer, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1326.jpg",
+        "problem": "What is the identified irregularity present in this image? A)Retinitis pigmentosa, B)Conjunctivitis, C)Choroidal Neovascularization (CNV), D)Optic nerve atrophy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1095.jpg",
+        "problem": "Is there any pathology evident in this image? A)The image reveals a minor abnormality., B)The image shows a possible abnormality, but further testing is required for confirmation., C)The findings in this image are inconclusive., D)No abnormality detected (normal)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1230.jpg",
+        "problem": "What does the image display as an abnormality? A)Uveitis, B)Conjunctivitis, C)Diabetic retinopathy, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1350.jpg",
+        "problem": "Is there any anomaly or irregularity seen in this image? A)The image indicates a potential abnormality that requires further investigation., B)Choroidal Neovascularization (CNV), C)Abnormalities are seen in multiple areas of the image., D)The image shows multiple abnormalities.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-2951435-1.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Uveitis, B)Cataracts, C)Presbyopia, D)Drusen",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1034.jpg",
+        "problem": "What are some characteristics of the abnormality visible in this image? A)There is a small hole in the macula, which is the central part of the retina., B)The image shows a complete absence of the macula., C)There is a dark spot in the periphery of the retina., D)The macula appears enlarged and swollen.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1055.jpg",
+        "problem": "What is the medical condition being depicted in this image? A)Cataracts, B)Macular edema, C)Optic neuritis, D)Drusen",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1114.jpg",
+        "problem": "What specific anomaly can be observed in this image? A)Cataract, B)Optic Nerve Atrophy, C)Age-related Macular Degeneration (AMD), D)Glaucoma",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-172472-1.jpeg",
+        "problem": "What is the name of the specific abnormality observed in this picture? A)Choroidal Neovascularization (CNV), B)Uveitis, C)Conjunctivitis, D)Optic nerve atrophy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1113.jpg",
+        "problem": "Which imaging technique is utilized to obtain this image? A)Electroencephalography (EEG), B)X-ray, C)Magnetic Resonance Imaging (MRI), D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1311.jpg",
+        "problem": "What characteristics are observable in the abnormality captured in this image? A)The condition is characterized by the accumulation of fluid in the central retina., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., D)The image depicts a cataract, evidenced by the clouding of the lens.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1214.jpg",
+        "problem": "What are the distinctive features of the abnormality observed in this image? A)The condition shown in this image is a result of a genetic mutation in the peripheral retina., B)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., C)The abnormality in this image is caused by excessive blood flow to the central retina., D)The image shows signs of damage to the blood vessels in the retina caused by diabetes.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1069.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Macular degeneration, B)Drusen, C)Optic nerve atrophy, D)Cataracts",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1158.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The choroidal neovascularization in the image is actually a normal aging process., B)The abnormality in the image is due to optic nerve atrophy., C)This is a normal oct image., D)The image displays an example of normal retinal pigmentation.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1046.jpg",
+        "problem": "Is there any deviation from normal in this image? A)The image does not provide enough information to determine if there is an abnormality., B)No abnormality detected (normal), C)The image shows a possible abnormality, but further testing is required for confirmation., D)There is a significant abnormality present in this image.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1218.jpg",
+        "problem": "What is the displayed anomaly depicted in this image? A)Retinitis pigmentosa, B)Conjunctivitis, C)No abnormality detected (normal), D)Retinal detachment",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1231.jpg",
+        "problem": "What are some distinctive characteristics of the anomaly shown in this picture? A)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., B)Exudates are small blue dots that gather around the optic nerve., C)Nevi are red growths that appear on the sclera of the eye., D)Cysts are large white masses that form on top of the retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1162.jpg",
+        "problem": "What specific abnormality is evident in the image? A)Glaucoma, B)Macular Hole (MH), C)Optic Nerve Atrophy, D)Diabetic Retinopathy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DME/DME-8525575-2.jpeg",
+        "problem": "What is the name of the specific condition seen in the image? A)Glaucoma, B)Diabetic Macular Edema (DME), C)Diabetic Retinopathy, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1105.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Retinal detachment, B)Age-related Macular Degeneration (AMD), C)Astigmatism, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1304.jpg",
+        "problem": "What is the name of the condition revealed in the image? A)Astigmatism, B)Conjunctivitis, C)Age-related Macular Degeneration (AMD), D)Glaucoma",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-5710007-2.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Uveitis, B)Cataracts, C)Presbyopia, D)Drusen",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1143.jpg",
+        "problem": "Is there any abnormal finding observed in this image? A)The image shows a possible abnormality, but further testing is required for confirmation., B)The image indicates a potential abnormality that requires further investigation., C)Choroidal Neovascularization (CNV), D)The image shows multiple abnormalities.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1214.jpg",
+        "problem": "What are the recognizable features of the abnormality seen in this image? A)Macular holes are small purple rings that encircle the cornea., B)Drusen are small yellow deposits that accumulate beneath the retina., C)Exudates are small blue dots that gather around the optic nerve., D)Cysts are large white masses that form on top of the retina.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1228.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Diabetic Retinopathy (DR), B)Glaucoma, C)Strabismus, D)Retinal detachment",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1011.jpg",
+        "problem": "What specific condition is visualized in this image? A)Uveitis, B)Retinal detachment, C)Cataracts, D)Diabetic Macular Edema (DME)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1251.jpg",
+        "problem": "What is the name of the particular abnormality displayed in this image? A)Macular degeneration, B)No abnormality detected (normal), C)Retinal detachment, D)Retinitis pigmentosa",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1205.jpg",
+        "problem": "What technology is utilized to obtain this image? A)Endoscopy, B)Magnetic Resonance Imaging (MRI), C)Computed Tomography (CT), D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1305.jpg",
+        "problem": "What are some distinguishing characteristics of the abnormality depicted in this image? A)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., B)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., C)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., D)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1280.jpg",
+        "problem": "What are some distinctive characteristics of the anomaly depicted in this image? A)The abnormality seen is a result of a genetic disorder affecting the liver., B)The image shows an abscess in the tonsils due to a bacterial infection., C)Macular Hole (MH), D)The image displays inflammation in the lungs caused by a respiratory infection.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1232.jpg",
+        "problem": "What are the prominent characteristics observed in this image depicting an abnormality? A)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., B)The image reveals a corneal ulcer, indicated by the open sore on the cornea., C)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., D)The image depicts a cataract, evidenced by the clouding of the lens.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1190.jpg",
+        "problem": "What is the identified irregularity depicted in the image? A)Macular Hole (MH), B)Retinal Detachment (RD), C)Optic Nerve Atrophy, D)Glaucoma",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1162.jpg",
+        "problem": "What is the name of the specific irregularity depicted in the provided image? A)Uveitis, B)No abnormality detected (normal), C)Retinitis pigmentosa, D)Conjunctivitis",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-8074563-1.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Cataracts, B)Drusen, C)Uveitis, D)Retinal detachment",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1343.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The image displays a skin rash caused by an allergic reaction., B)Macular Hole (MH), C)The image displays inflammation in the lungs caused by a respiratory infection., D)The image shows an abscess in the tonsils due to a bacterial infection.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-6193297-1.jpeg",
+        "problem": "What is the identified abnormality revealed in this oct image? A)Cataracts, B)Nystagmus, C)Drusen, D)Presbyopia",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1144.jpg",
+        "problem": "What is the specific abnormality depicted in this image? A)Uveitis, B)Corneal ulcer, C)Choroidal Neovascularization (CNV), D)Optic nerve atrophy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-197082-1.jpeg",
+        "problem": "Is there any anomaly or irregularity detected in the oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-3100637-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)No., B)Yes",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1247.jpg",
+        "problem": "What are some prominent features of the anomaly depicted in this image? A)The image shows signs of damage to the blood vessels in the retina caused by diabetes., B)The abnormality in this image is due to a deficiency of nutrients in the outer retina., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The abnormality in this image is caused by excessive blood flow to the central retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1060.jpg",
+        "problem": "What are the distinguishing characteristics of the anomaly observed in this image? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DME/DME-1274315-2.jpeg",
+        "problem": "What is the precise anomaly depicted in the displayed image? A)Cataracts, B)Diabetic Macular Edema (DME), C)Retinal detachment, D)Optic neuritis",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1056.jpg",
+        "problem": "Is there any irregularity observed in this image? A)The image reveals a minor abnormality., B)Choroidal Neovascularization (CNV), C)The image indicates a potential abnormality that requires further investigation., D)The image shows a possible abnormality, but further testing is required for confirmation.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1204.jpg",
+        "problem": "What is the precise anomaly depicted in this visual representation? A)Color blindness, B)Strabismus, C)Macular Hole (MH), D)Optic neuritis",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1223.jpg",
+        "problem": "Is there any indication of abnormality observed in this image? A)The image shows a possible abnormality, but further testing is required for confirmation., B)Choroidal Neovascularization (CNV), C)The abnormality in this image is insignificant., D)The image shows multiple abnormalities.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1347.jpg",
+        "problem": "Is there any anomaly or irregularity observed in this image? A)Choroidal Neovascularization (CNV), B)The image suggests a potential abnormality., C)The image indicates a potential abnormality that requires further investigation., D)The image does not provide enough information to determine if there is an abnormality.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1312.jpg",
+        "problem": "What is the name of the medical condition depicted in this image? A)Glaucoma, B)Optic neuritis, C)Diabetic Retinopathy (DR), D)Age-related macular degeneration (AMD)",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1197.jpg",
+        "problem": "What distinctive features can be observed in the abnormality depicted in this photograph? A)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., B)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., C)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., D)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1136.jpg",
+        "problem": "What is the specific anomaly visible in this image? A)Diabetic Retinopathy, B)Optic Nerve Atrophy, C)Cataract, D)Age-related Macular Degeneration (AMD)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1344.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Diabetic Macular Edema (DME), B)Age-related Macular Degeneration, C)Color blindness, D)Optic neuritis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1330.jpg",
+        "problem": "What is the name of the specific condition depicted in this picture? A)Retinal detachment, B)Macular hole, C)Age-related Macular Degeneration, D)Central Serous Retinopathy (CSR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1316.jpg",
+        "problem": "What are the characteristics of the abnormality depicted in the image? A)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., B)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., C)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., D)Drusen are small yellow deposits that accumulate beneath the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1330.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Cataracts, B)Retinitis pigmentosa, C)No abnormality detected (normal), D)Macular degeneration",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1333.jpg",
+        "problem": "Identify the pathology indicated in the provided picture. A)Drusen, B)Glaucoma, C)Retinal detachment, D)Diabetic retinopathy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1334.jpg",
+        "problem": "What are the characteristics or features of the abnormality depicted in this image? A)Drusen are small yellow deposits that accumulate beneath the retina., B)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., C)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., D)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1049.jpg",
+        "problem": "What is the name of the medical condition indicated in this picture? A)Strabismus, B)Macular Hole (MH), C)Color blindness, D)Glaucoma",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1076.jpg",
+        "problem": "What is the medical term for the abnormality displayed in this image? A)Optic nerve atrophy, B)Drusen, C)Diabetic retinopathy, D)Macular degeneration",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1085.jpg",
+        "problem": "What are some notable characteristics of the anomaly observed in this image? A)The image depicts a cataract, evidenced by the clouding of the lens., B)The condition is characterized by the accumulation of fluid in the central retina., C)The image reveals a corneal ulcer, indicated by the open sore on the cornea., D)The image shows an enlarged optic nerve caused by glaucoma.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1332.jpg",
+        "problem": "What are some distinct characteristics of the abnormality depicted in this image? A)The image displays a skin rash caused by an allergic reaction., B)The abnormality seen is a result of nerve damage in the spinal cord., C)The image shows an abscess in the tonsils due to a bacterial infection., D)The image shows signs of damage to the blood vessels in the retina caused by diabetes.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1043.jpg",
+        "problem": "What does this image reveal in terms of a specific abnormality? A)Corneal ulcer, B)Macular Hole (MH), C)Age-related macular degeneration (AMD), D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1009.jpg",
+        "problem": "What are the distinguishing features of the anomaly depicted in this image? A)The condition shown in this image is a result of a genetic mutation in the peripheral retina., B)The abnormality in this image is due to a deficiency of nutrients in the outer retina., C)The image shows signs of damage to the blood vessels in the retina caused by diabetes., D)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1224.jpg",
+        "problem": "Is the image showing any anomalies? A)The image does not provide enough information to determine if there is an abnormality., B)The image reveals a minor abnormality., C)No abnormality detected (normal), D)The image shows multiple abnormalities.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1278.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Age-related Macular Degeneration (AMD), B)Cataract, C)Optic Nerve Atrophy, D)Retinal Detachment (RD)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1182.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., B)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., C)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., D)Drusen are small yellow deposits that accumulate beneath the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1078.jpg",
+        "problem": "Identify the pathological condition depicted in the photograph. A)Diabetic Retinopathy, B)Central Serous Retinopathy (CSR), C)Cataracts, D)Optic neuritis",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1045.jpg",
+        "problem": "What are some characteristics of the anomaly observed in this image? A)Exudates are small blue dots that gather around the optic nerve., B)Nevi are red growths that appear on the sclera of the eye., C)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., D)Cysts are large white masses that form on top of the retina.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1207.jpg",
+        "problem": "What are some discernible characteristics of the anomaly seen in this image? A)The abnormality in the image is indicative of a tumor in the brain., B)Macular Hole (MH), C)The image indicates a blockage in the urinary tract caused by kidney stones., D)The image reveals a fracture in the femur bone.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1110.jpg",
+        "problem": "What specific condition is evident in this image? A)Central Serous Retinopathy (CSR), B)Uveitis, C)Cataracts, D)Color blindness",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1019.jpg",
+        "problem": "What distinctive features can be identified in the pathology shown in this picture? A)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., B)The abnormality is a result of a detached retina., C)The abnormality is characterized by a jagged edge around the macula., D)The macula appears enlarged and swollen.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-2785977-1.jpeg",
+        "problem": "What is the particular anomaly depicted in this oct image? A)Uveitis, B)Drusen, C)Retinal detachment, D)Strabismus",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1110.jpg",
+        "problem": "What are the distinctive features of the abnormality depicted in this image? A)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., D)The image shows an enlarged optic nerve caused by glaucoma.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1234.jpg",
+        "problem": "What specific characteristics can be observed regarding the anomaly shown in the photograph? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The image reveals a corneal ulcer, indicated by the open sore on the cornea., D)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME).",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1265.jpg",
+        "problem": "What type of imaging technique is employed for the acquisition of this image? A)X-ray, B)Positron Emission Tomography (PET), C)Fluoroscopy, D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1295.jpg",
+        "problem": "What characteristics stand out in the depicted anomaly within the image? A)The abnormality seen is a result of a genetic disorder affecting the liver., B)The abnormality in the image is a manifestation of arthritis in the joints., C)The image shows an abscess in the tonsils due to a bacterial infection., D)Macular Hole (MH)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-1699976-4.jpeg",
+        "problem": "What is the medical term for the abnormality indicated in this image? A)Choroidal Neovascularization (CNV), B)Glaucoma, C)Macular degeneration, D)Conjunctivitis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1155.jpg",
+        "problem": "Which imaging technique is employed for obtaining this image? A)Endoscopy, B)Ultrasound, C)Optical Coherence Tomography (OCT), D)Thermography",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-447690-1.jpeg",
+        "problem": "Which diagnostic technique produced this picture? A)Ultrasound, B)Infrared imaging, C)Optical Coherence Tomography (OCT), D)Fluoroscopy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1327.jpg",
+        "problem": "What are the distinguishing characteristics of the anomaly depicted in this image? A)The macula appears enlarged and swollen., B)The abnormality is a result of a detached retina., C)There is a dark spot in the periphery of the retina., D)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1331.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Cataracts, B)Diabetic Retinopathy (DR), C)Color blindness, D)Macular degeneration",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1248.jpg",
+        "problem": "What is the name of the specific abnormality revealed in this image? A)Diabetic Retinopathy, B)Age-related Macular Degeneration (AMD), C)Optic Nerve Atrophy, D)Retinal Detachment (RD)",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1202.jpg",
+        "problem": "What is the imaging modality employed to generate this image? A)Optical Coherence Tomography (OCT), B)X-ray, C)Magnetic Resonance Imaging (MRI), D)Mammography",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1125.jpg",
+        "problem": "What are the observed characteristics of the abnormality depicted in this image? A)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack., B)Macular Hole (MH), C)The image shows an abscess in the tonsils due to a bacterial infection., D)The image reveals a fracture in the femur bone.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1104.jpg",
+        "problem": "What are the distinct characteristics of the anomaly seen in this image? A)Exudates are small blue dots that gather around the optic nerve., B)Hemorrhages are black spots that develop on the lens of the eye., C)Nevi are red growths that appear on the sclera of the eye., D)Drusen are small yellow deposits that accumulate beneath the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1348.jpg",
+        "problem": "What does this image show in terms of a specific abnormality? A)Cataracts, B)Diabetic Macular Edema (DME), C)Optic neuritis, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1202.jpg",
+        "problem": "What can be observed about the abnormality visible in this image? A)The image shows a complete absence of the macula., B)The abnormality is a result of a detached retina., C)There is a dark spot in the periphery of the retina., D)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1080.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The abnormality in the image is a manifestation of arthritis in the joints., B)The image displays inflammation in the lungs caused by a respiratory infection., C)Macular Hole (MH), D)The image shows an abscess in the tonsils due to a bacterial infection.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1133.jpg",
+        "problem": "What are some distinguishing characteristics of the abnormality observed in this image? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1247.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Diabetic Macular Edema (DME), B)Uveitis, C)Papilledema, D)Optic nerve atrophy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1100.jpg",
+        "problem": "Is there any abnormality detected in this image? A)The image does not provide enough information to determine if there is an abnormality., B)The image suggests a potential abnormality., C)The image indicates a potential abnormality that requires further investigation., D)No abnormality detected (normal)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1217.jpg",
+        "problem": "What are some distinguishable characteristics of the abnormality depicted in this image? A)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., B)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1154.jpg",
+        "problem": "What specific characteristics are observed in the abnormality depicted in this image? A)The condition shown in this image is a result of a genetic mutation in the peripheral retina., B)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., C)The image shows signs of damage to the blood vessels in the retina caused by diabetes., D)The condition depicted in this image is a result of inflammation in the macula.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1207.jpg",
+        "problem": "What are the characteristics of the abnormality observed in this image? A)The abnormality in the image is a result of retinal detachment., B)The image shows a normal blood vessel pattern within the retina., C)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina., D)The choroidal neovascularization in the image is actually a normal aging process.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1112.jpg",
+        "problem": "What is the name of the specific abnormality visible in this image? A)Glaucoma, B)Cataract, C)Age-related Macular Degeneration (AMD), D)Diabetic Retinopathy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-2095710-1.jpeg",
+        "problem": "Is there any presence of abnormality detected in the oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1278.jpg",
+        "problem": "What characteristics are visible in this picture that indicate an anomaly? A)The image reveals a fracture in the femur bone., B)The abnormality seen is a result of nerve damage in the spinal cord., C)The image shows signs of damage to the blood vessels in the retina caused by diabetes., D)The image displays a skin rash caused by an allergic reaction.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1021.jpg",
+        "problem": "What characteristics can be observed in the abnormality depicted in this image? A)The image shows an enlarged optic nerve caused by glaucoma., B)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., C)The condition is characterized by the accumulation of fluid in the central retina., D)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1243.jpg",
+        "problem": "What are the distinctive characteristics of the irregularity observed in this image? A)Cysts are large white masses that form on top of the retina., B)Nevi are red growths that appear on the sclera of the eye., C)Macular holes are small purple rings that encircle the cornea., D)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME).",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1191.jpg",
+        "problem": "What is the particular abnormality visible in this image? A)Vitreous hemorrhage, B)Retinal detachment, C)Drusen, D)Papilledema",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1070.jpg",
+        "problem": "What specific abnormality is demonstrated in this image? A)Diabetic Retinopathy, B)Retinal Detachment (RD), C)Age-related Macular Degeneration (AMD), D)Optic Nerve Atrophy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1057.jpg",
+        "problem": "What are some distinctive characteristics of the abnormality seen in this image? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The image reveals a corneal ulcer, indicated by the open sore on the cornea., C)The condition is characterized by the accumulation of fluid in the central retina., D)The image shows an enlarged optic nerve caused by glaucoma.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1031.jpg",
+        "problem": "What are some characteristic features of the abnormality observed in the image? A)Drusen are small yellow deposits that accumulate beneath the retina., B)Exudates are small blue dots that gather around the optic nerve., C)Hemorrhages are black spots that develop on the lens of the eye., D)Cysts are large white masses that form on top of the retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1112.jpg",
+        "problem": "What is the name for the particular anomaly depicted in this image? A)Retinitis pigmentosa, B)Central Serous Retinopathy (CSR), C)Optic nerve atrophy, D)Macular degeneration",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1291.jpg",
+        "problem": "What are the notable characteristics of the abnormality seen in the image? A)Hemorrhages are black spots that develop on the lens of the eye., B)Cysts are large white masses that form on top of the retina., C)Exudates are small blue dots that gather around the optic nerve., D)Drusen are small yellow deposits that accumulate beneath the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1344.jpg",
+        "problem": "Is there any indication of an abnormality in this image? A)The image shows multiple abnormalities., B)The image does not provide enough information to determine if there is an abnormality., C)The abnormality in this image is insignificant., D)No abnormality detected (normal)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1006.jpg",
+        "problem": "Is there any indication of a medical anomaly in this image? A)The image shows multiple abnormalities., B)Choroidal Neovascularization (CNV), C)Abnormalities are seen in multiple areas of the image., D)The image reveals a minor abnormality.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1209.jpg",
+        "problem": "What can you say about the characteristics of the abnormality depicted in this image? A)The image indicates a blockage in the urinary tract caused by kidney stones., B)The abnormality seen is a result of a genetic disorder affecting the liver., C)The image displays inflammation in the lungs caused by a respiratory infection., D)Macular Hole (MH)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1282.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The abnormality in the image is a result of retinal detachment., B)The abnormality in the image is due to optic nerve atrophy., C)The image displays an example of normal retinal pigmentation., D)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1241.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Glaucoma, B)Retinal detachment, C)Diabetic Macular Edema (DME), D)Corneal dystrophy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1246.jpg",
+        "problem": "What is the name for the specific abnormality seen in this image? A)Optic nerve atrophy, B)Diabetic retinopathy, C)Diabetic Macular Edema (DME), D)Glaucoma",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1029.jpg",
+        "problem": "What is the name of the particular anomaly displayed in this image? A)Retinal detachment, B)Cataracts, C)Optic nerve atrophy, D)No abnormality detected (normal)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1254.jpg",
+        "problem": "What are some notable characteristics observed in this image displaying an abnormality? A)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., B)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., C)The image reveals a corneal ulcer, indicated by the open sore on the cornea., D)The image shows an enlarged optic nerve caused by glaucoma.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1201.jpg",
+        "problem": "What type of imaging technique is utilized to obtain this particular image? A)Positron Emission Tomography (PET), B)Fluoroscopy, C)Optical Coherence Tomography (OCT), D)X-ray",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-2489093-2.jpeg",
+        "problem": "What is the oct image indicating as an abnormality? A)Strabismus, B)Cataracts, C)Drusen, D)Uveitis",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1344.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Macular degeneration, B)Retinitis pigmentosa, C)Choroidal Neovascularization (CNV), D)Retinal detachment",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1015.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The image displays an example of normal retinal pigmentation., B)The abnormality in the image is a result of retinal detachment., C)The image shows a normal blood vessel pattern within the retina., D)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1237.jpg",
+        "problem": "What specific pathological condition is indicated by this image? A)Macular edema, B)Diabetic retinopathy, C)Glaucoma, D)Age-related Macular Degeneration (AMD)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1220.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Astigmatism, B)Macular Hole (MH), C)Retinal detachment, D)Corneal ulcer",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-4343867-1.jpeg",
+        "problem": "Which imaging modality was utilized for obtaining this image? A)Electroencephalography (EEG), B)Optical Coherence Tomography (OCT), C)Computed Tomography (CT), D)Magnetic Resonance Imaging (MRI)",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1058.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Central Serous Retinopathy (CSR), B)Retinal detachment, C)Macular hole, D)Uveitis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1002.jpg",
+        "problem": "What is the name of the specific abnormality observed in the presented image? A)Retinitis pigmentosa, B)Color blindness, C)Diabetic Retinopathy (DR), D)Cataracts",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1217.jpg",
+        "problem": "What is the name of the specific condition indicated by the abnormality seen in this image? A)Drusen, B)Color blindness, C)Macular edema, D)Conjunctivitis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1295.jpg",
+        "problem": "What type of imaging modality is employed to capture this particular image? A)Endoscopy, B)Optical Coherence Tomography (OCT), C)X-ray, D)Mammography",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1189.jpg",
+        "problem": "Is there any indication of abnormality in this image? A)No abnormality detected (normal), B)Abnormalities are seen in multiple areas of the image., C)The abnormality in this image is insignificant., D)The image reveals a minor abnormality.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1215.jpg",
+        "problem": "Is there any presence of deviation in this image? A)The image shows multiple abnormalities., B)No abnormality detected (normal), C)The abnormality in this image is insignificant., D)The findings in this image are inconclusive.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1139.jpg",
+        "problem": "What is the name for the specific condition depicted in this image? A)Drusen, B)Diabetic retinopathy, C)Retinal detachment, D)Astigmatism",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1279.jpg",
+        "problem": "What are some distinct features of the abnormality observed in the image? A)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., B)The abnormality in this image is due to a deficiency of nutrients in the outer retina., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The image shows signs of damage to the blood vessels in the retina caused by diabetes.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1290.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Drusen, B)Glaucoma, C)Papilledema, D)Corneal dystrophy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1197.jpg",
+        "problem": "What are some notable characteristics of the abnormality visible in this image? A)The image shows signs of damage to the blood vessels in the retina caused by diabetes., B)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack., C)The abnormality seen is a result of nerve damage in the spinal cord., D)The image displays a skin rash caused by an allergic reaction.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1200.jpg",
+        "problem": "What are some distinguishable characteristics of the anomaly present in this image? A)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., B)Cysts are large white masses that form on top of the retina., C)Hemorrhages are black spots that develop on the lens of the eye., D)Nevi are red growths that appear on the sclera of the eye.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1119.jpg",
+        "problem": "What is the imaging modality employed to obtain this image? A)Fluoroscopy, B)Optical Coherence Tomography (OCT), C)Positron Emission Tomography (PET), D)Magnetic Resonance Imaging (MRI)",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1240.jpg",
+        "problem": "What specific pathological condition is depicted in the provided picture? A)Central Serous Retinopathy (CSR), B)Macular hole, C)Diabetic Retinopathy, D)Optic neuritis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1023.jpg",
+        "problem": "What is the diagnosis of the condition revealed in this image? A)Retinal detachment, B)Diabetic Macular Edema (DME), C)Color blindness, D)Diabetic Retinopathy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1261.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)This is a normal oct image., B)The abnormality in the image is a result of retinal detachment., C)The choroidal neovascularization in the image is actually a normal aging process., D)The abnormality in the image is due to optic nerve atrophy.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1011.jpg",
+        "problem": "What is the identified condition displayed in the image? A)Central Serous Retinopathy (CSR), B)Color blindness, C)Macular hole, D)Optic neuritis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1184.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Papilledema, B)Drusen, C)Uveitis, D)Cataracts",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1171.jpg",
+        "problem": "What are the characteristics of the abnormality seen in the image? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The condition is characterized by the accumulation of fluid in the central retina., C)The image shows an enlarged optic nerve caused by glaucoma., D)The image depicts a cataract, evidenced by the clouding of the lens.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1253.jpg",
+        "problem": "What is the particular anomaly depicted in this image? A)Optic Nerve Atrophy, B)Age-related Macular Degeneration (AMD), C)Retinal Detachment (RD), D)Diabetic Retinopathy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1145.jpg",
+        "problem": "What are the observed characteristics of the abnormality depicted in this image? A)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., B)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., C)The image depicts a cataract, evidenced by the clouding of the lens., D)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1198.jpg",
+        "problem": "What are the characteristics of the abnormality visible in this image? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Drusen are small yellow deposits that accumulate beneath the retina., C)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., D)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-2126186-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/val/DME/DME-9583225-2.jpeg",
+        "problem": "What is the specific abnormality shown in this image? A)Glaucoma, B)Diabetic Macular Edema (DME), C)Optic neuritis, D)Diabetic Retinopathy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1232.jpg",
+        "problem": "What is the name of the specific anomaly depicted in this visual representation? A)Diabetic Retinopathy, B)Retinal Detachment (RD), C)Macular Hole (MH), D)Optic Nerve Atrophy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1159.jpg",
+        "problem": "What is the featured anomaly captured in this image? A)Corneal ulcer, B)Conjunctivitis, C)Central Serous Retinopathy (CSR), D)Cataracts",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1155.jpg",
+        "problem": "What is the specific condition indicated by the abnormality visible in this image? A)Age-related macular degeneration (AMD), B)Color blindness, C)Macular Hole (MH), D)Corneal ulcer",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1088.jpg",
+        "problem": "What are the defining features of the abnormality observed in this image? A)The condition shown in this image is a result of a genetic mutation in the peripheral retina., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The abnormality in this image is due to a deficiency of nutrients in the outer retina., D)The abnormality in this image is caused by excessive blood flow to the central retina.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1100.jpg",
+        "problem": "What type of imaging modality is utilized for capturing this image? A)Mammography, B)Magnetic Resonance Imaging (MRI), C)Optical Coherence Tomography (OCT), D)Endoscopy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1156.jpg",
+        "problem": "What is the anomaly depicted in this picture? A)Diabetic Macular Edema (DME), B)Corneal abrasion, C)Retinal detachment, D)Glaucoma",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1075.jpg",
+        "problem": "What is the documented anomaly depicted in this picture? A)Glaucoma, B)Corneal abrasion, C)Diabetic Retinopathy, D)Diabetic Macular Edema (DME)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1131.jpg",
+        "problem": "What is the name of the specific abnormality evident in this image? A)Age-related Macular Degeneration (AMD), B)Optic Nerve Atrophy, C)Retinal Detachment (RD), D)Diabetic Retinopathy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1157.jpg",
+        "problem": "What is the name of the particular abnormality depicted in this image? A)Uveitis, B)Papilledema, C)Diabetic Macular Edema (DME), D)Corneal dystrophy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1181.jpg",
+        "problem": "What are some characteristics of the anomaly depicted in this image? A)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The image depicts a cataract, evidenced by the clouding of the lens., D)The image reveals a corneal ulcer, indicated by the open sore on the cornea.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1330.jpg",
+        "problem": "What is the diagnosis of the abnormality seen in this image? A)Conjunctivitis (pink eye), B)Macular Hole (MH), C)Optic neuritis, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1017.jpg",
+        "problem": "What is the name of the specific anomaly displayed in this image? A)Cataracts, B)Uveitis, C)Diabetic Macular Edema (DME), D)Vitreous hemorrhage",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1208.jpg",
+        "problem": "What is the name of the specific abnormality exhibited in the image? A)Uveitis, B)Choroidal Neovascularization (CNV), C)Diabetic retinopathy, D)Optic nerve atrophy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1144.jpg",
+        "problem": "What is the name of the condition seen in this image? A)Glaucoma, B)Cataracts, C)Age-related Macular Degeneration (AMD), D)Astigmatism",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1349.jpg",
+        "problem": "What is the particular abnormality observed in this image? A)Cataract, B)Optic Nerve Atrophy, C)Retinal Detachment (RD), D)Macular Hole (MH)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-1246453-1.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Drusen, B)Diabetic retinopathy, C)Astigmatism, D)Nystagmus",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1136.jpg",
+        "problem": "What are some distinct characteristics of the abnormality visible in this image? A)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., B)Drusen are small yellow deposits that accumulate beneath the retina., C)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., D)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-1487749-4.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Drusen, B)Strabismus, C)Retinal detachment, D)Diabetic retinopathy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1285.jpg",
+        "problem": "What is the observed abnormality in this image? A)Glaucoma, B)Diabetic retinopathy, C)Drusen, D)Macular edema",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-2167295-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-2108193-2.jpeg",
+        "problem": "What is the specific finding indicated by this oct image? A)Astigmatism, B)Uveitis, C)Drusen, D)Nystagmus",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1186.jpg",
+        "problem": "Is there any abnormality observed in this image? A)The findings in this image are inconclusive., B)Choroidal Neovascularization (CNV), C)Abnormalities are seen in multiple areas of the image., D)The image suggests a potential abnormality.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1223.jpg",
+        "problem": "What distinctive features can you identify in the pathology depicted in this photograph? A)The image depicts a cataract, evidenced by the clouding of the lens., B)The image shows an enlarged optic nerve caused by glaucoma., C)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., D)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME).",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1348.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Macular Hole (MH), B)Conjunctivitis (pink eye), C)Cataracts, D)Optic neuritis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1119.jpg",
+        "problem": "What does this medical image indicate is present? A)Cataracts, B)Drusen, C)Macular degeneration, D)Optic nerve atrophy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-172472-1.jpeg",
+        "problem": "What type of imaging technology was utilized to produce this image? A)Fluoroscopy, B)Optical Coherence Tomography (OCT), C)Positron Emission Tomography (PET), D)Infrared imaging",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1128.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Diabetic retinopathy, B)Drusen, C)Glaucoma, D)Vitreous hemorrhage",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1251.jpg",
+        "problem": "What type of medical imaging is utilized to obtain this image? A)X-ray, B)Optical Coherence Tomography (OCT), C)Endoscopy, D)Fluoroscopy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1180.jpg",
+        "problem": "What type of pathological condition is depicted in the provided picture? A)Glaucoma, B)Drusen, C)Diabetic retinopathy, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1034.jpg",
+        "problem": "What specific characteristics can be observed in this image that indicate an abnormality? A)The abnormality is characterized by a jagged edge around the macula., B)There is a dark spot in the periphery of the retina., C)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., D)The macula appears enlarged and swollen.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1246.jpg",
+        "problem": "What are the distinguishing features of the abnormality in this image? A)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., B)The condition shown in this image is a result of a genetic mutation in the peripheral retina., C)The abnormality in this image is caused by excessive blood flow to the central retina., D)The condition is characterized by the accumulation of fluid in the central retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1029.jpg",
+        "problem": "What technique is utilized to obtain this image? A)Positron Emission Tomography (PET), B)Optical Coherence Tomography (OCT), C)Endoscopy, D)Thermography",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1091.jpg",
+        "problem": "What is the primary anomaly depicted in this picture? A)Diabetic retinopathy, B)Uveitis, C)Glaucoma, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1222.jpg",
+        "problem": "Is there any visible anomaly in this image? A)Choroidal Neovascularization (CNV), B)Abnormalities are seen in multiple areas of the image., C)The findings in this image are inconclusive., D)The abnormality in this image is insignificant.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DME/DME-563695-2.jpeg",
+        "problem": "What is the pathology depicted in the provided image? A)Glaucoma, B)Uveitis, C)Diabetic Macular Edema (DME), D)Age-related Macular Degeneration",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-779442-2.jpeg",
+        "problem": "What is the abnormality identified in the image? A)Corneal ulcer, B)Choroidal Neovascularization (CNV), C)Retinitis pigmentosa, D)Glaucoma",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1135.jpg",
+        "problem": "What are the distinguishing characteristics of the anomaly in this image? A)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., B)The abnormality is characterized by a jagged edge around the macula., C)The macula appears enlarged and swollen., D)The abnormality is a result of a detached retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1145.jpg",
+        "problem": "What are some characteristics of the abnormality seen in this image? A)The abnormality seen is a result of nerve damage in the spinal cord., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The abnormality seen is a result of a genetic disorder affecting the liver., D)The image indicates a blockage in the urinary tract caused by kidney stones.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1076.jpg",
+        "problem": "What type of imaging technique is employed to capture this particular image? A)X-ray, B)Optical Coherence Tomography (OCT), C)Endoscopy, D)Magnetic Resonance Imaging (MRI)",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1065.jpg",
+        "problem": "What can be observed about the abnormality in this image? A)The abnormality in the image is indicative of a tumor in the brain., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The image reveals a fracture in the femur bone., D)The image indicates a blockage in the urinary tract caused by kidney stones.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-9049813-1.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Drusen, B)Diabetic retinopathy, C)Nystagmus, D)Glaucoma",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-48053-1.jpeg",
+        "problem": "Is there any visible abnormality in this oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1063.jpg",
+        "problem": "What is the name for the specific anomaly depicted in the provided image? A)No abnormality detected (normal), B)Uveitis, C)Retinal detachment, D)Macular degeneration",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1124.jpg",
+        "problem": "What are some characteristic features of the abnormality depicted in this image? A)The image depicts a cataract, evidenced by the clouding of the lens., B)The image reveals a corneal ulcer, indicated by the open sore on the cornea., C)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., D)The condition is characterized by the accumulation of fluid in the central retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1102.jpg",
+        "problem": "What is a notable characteristic of the abnormality observed in the image? A)The abnormality in this image is due to a deficiency of nutrients in the outer retina., B)The condition is characterized by the accumulation of fluid in the central retina., C)The abnormality in this image is caused by excessive blood flow to the central retina., D)The condition shown in this image is a result of a genetic mutation in the peripheral retina.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-3241692-2.jpeg",
+        "problem": "What is the specific abnormality shown in this image? A)Corneal ulcer, B)Choroidal Neovascularization (CNV), C)Conjunctivitis, D)Optic nerve atrophy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1197.jpg",
+        "problem": "What does this image demonstrate as a specific abnormality? A)Retinal detachment, B)Uveitis, C)No abnormality detected (normal), D)Diabetic retinopathy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1059.jpg",
+        "problem": "What characteristics can you identify regarding the irregularity depicted in this photo? A)The image reveals a corneal ulcer, indicated by the open sore on the cornea., B)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., C)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., D)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1171.jpg",
+        "problem": "What is the diagnostic term for the anomaly depicted in this picture? A)Papilledema, B)Vitreous hemorrhage, C)Drusen, D)Cataracts",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1084.jpg",
+        "problem": "What distinctive features can you identify in the abnormality depicted in the photograph? A)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The image shows an enlarged optic nerve caused by glaucoma., D)The image reveals a corneal ulcer, indicated by the open sore on the cornea.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1189.jpg",
+        "problem": "What can be observed about the abnormality in this image? A)The image displays an example of normal retinal pigmentation., B)This is a normal oct image., C)The abnormality in the image is due to optic nerve atrophy., D)The abnormality in the image is a result of retinal detachment.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1085.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The image shows a normal blood vessel pattern within the retina., B)This is a normal oct image., C)The abnormality in the image is a result of retinal detachment., D)The image displays an example of normal retinal pigmentation.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1008.jpg",
+        "problem": "What are the distinguishing features of the abnormality captured in this image? A)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., B)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., C)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., D)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1329.jpg",
+        "problem": "What characteristics are associated with the abnormality seen in this image? A)The abnormality in this image is due to a deficiency of nutrients in the outer retina., B)The condition is characterized by the accumulation of fluid in the central retina., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The condition depicted in this image is a result of inflammation in the macula.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1185.jpg",
+        "problem": "What are the distinguishing characteristics of the anomaly present in this image? A)Hemorrhages are black spots that develop on the lens of the eye., B)Cysts are large white masses that form on top of the retina., C)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., D)Macular holes are small purple rings that encircle the cornea.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1208.jpg",
+        "problem": "What can be identified from the image as a specific abnormality? A)Optic neuritis, B)Cataracts, C)Macular Hole (MH), D)Conjunctivitis (pink eye)",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1037.jpg",
+        "problem": "What type of pathological condition is depicted in the provided picture? A)Cataract, B)Age-related Macular Degeneration (AMD), C)Diabetic Retinopathy, D)Retinal Detachment (RD)",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1238.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Macular degeneration, B)Cataracts, C)Corneal dystrophy, D)Drusen",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1271.jpg",
+        "problem": "What is the name of the abnormality indicated in this image? A)Astigmatism, B)Glaucoma, C)Optic neuritis, D)Drusen",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1304.jpg",
+        "problem": "What is the name of the particular condition displayed in this image? A)Conjunctivitis, B)Color blindness, C)Central Serous Retinopathy (CSR), D)Glaucoma",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1192.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The image shows an abscess in the tonsils due to a bacterial infection., B)Macular Hole (MH), C)The image indicates a blockage in the urinary tract caused by kidney stones., D)The abnormality in the image is indicative of a tumor in the brain.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1020.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Retinal detachment, B)Corneal dystrophy, C)Macular degeneration, D)Drusen",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1197.jpg",
+        "problem": "What are the distinguishable features of the anomaly seen in this image? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The image reveals a corneal ulcer, indicated by the open sore on the cornea., C)The image depicts a cataract, evidenced by the clouding of the lens., D)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME).",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1104.jpg",
+        "problem": "What can you tell me about the abnormalities observed in this image? A)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., B)The image shows an enlarged optic nerve caused by glaucoma., C)The image reveals a corneal ulcer, indicated by the open sore on the cornea., D)The condition is characterized by the accumulation of fluid in the central retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1222.jpg",
+        "problem": "What does this image indicate in terms of an abnormality? A)Age-related Macular Degeneration, B)Color blindness, C)Corneal abrasion, D)Central Serous Retinopathy (CSR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1206.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Astigmatism, B)Diabetic Retinopathy (DR), C)Strabismus, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1138.jpg",
+        "problem": "What do you call the specific abnormality observed in this image? A)Retinal detachment, B)Color blindness, C)Optic neuritis, D)Diabetic Macular Edema (DME)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1038.jpg",
+        "problem": "What are some distinguishing characteristics of the abnormality observed in the image? A)There is a dark spot in the periphery of the retina., B)The macula appears enlarged and swollen., C)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., D)The abnormality is a result of a detached retina.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1118.jpg",
+        "problem": "Is this image free of any abnormalities? A)The image shows a possible abnormality, but further testing is required for confirmation., B)The image does not provide enough information to determine if there is an abnormality., C)The image indicates a potential abnormality that requires further investigation., D)No abnormality detected (normal)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1046.jpg",
+        "problem": "What characteristics stand out in the depicted abnormality within this visual representation? A)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., B)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., C)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., D)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-3244919-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1174.jpg",
+        "problem": "Is there any anomaly observable in this image? A)The image does not provide enough information to determine if there is an abnormality., B)The image shows multiple abnormalities., C)Choroidal Neovascularization (CNV), D)Abnormalities are seen in multiple areas of the image.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1108.jpg",
+        "problem": "What is the name of the medical condition displayed in this picture? A)Corneal ulcer, B)Central Serous Retinopathy (CSR), C)Retinitis pigmentosa, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1041.jpg",
+        "problem": "What is the name for the particular abnormality observed in this image? A)Drusen, B)Cataracts, C)Vitreous hemorrhage, D)Diabetic retinopathy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1236.jpg",
+        "problem": "What are some distinguishing features or characteristics of the abnormality depicted in this image? A)The image shows signs of damage to the blood vessels in the retina caused by diabetes., B)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The abnormality in this image is due to a deficiency of nutrients in the outer retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1336.jpg",
+        "problem": "What can you tell me about the characteristic features of the abnormality observed in this image? A)The image shows a normal blood vessel pattern within the retina., B)This is a normal oct image., C)The abnormality in the image is due to optic nerve atrophy., D)The choroidal neovascularization in the image is actually a normal aging process.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1006.jpg",
+        "problem": "What distinctive features can be observed in the abnormality shown in the picture? A)The image reveals a fracture in the femur bone., B)The abnormality in the image is a manifestation of arthritis in the joints., C)The image shows signs of damage to the blood vessels in the retina caused by diabetes., D)The abnormality in the image is indicative of a tumor in the brain.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1008.jpg",
+        "problem": "What characteristics can be observed in the abnormality displayed in the image? A)The image displays inflammation in the lungs caused by a respiratory infection., B)The image shows an abscess in the tonsils due to a bacterial infection., C)The abnormality in the image is indicative of a tumor in the brain., D)Macular Hole (MH)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1011.jpg",
+        "problem": "What imaging modality is used to capture this image? A)Thermography, B)Optical Coherence Tomography (OCT), C)Mammography, D)Fluoroscopy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1256.jpg",
+        "problem": "What characteristics can you identify in the abnormality depicted in this image? A)There is a small hole in the macula, which is the central part of the retina., B)The abnormality is characterized by a jagged edge around the macula., C)The abnormality is a result of a detached retina., D)There is a dark spot in the periphery of the retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1319.jpg",
+        "problem": "What imaging modality is used to capture this image? A)X-ray, B)Fluoroscopy, C)Computed Tomography (CT), D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1149.jpg",
+        "problem": "What are the noticeable characteristics of the abnormality depicted in this image? A)Cysts are large white masses that form on top of the retina., B)Hemorrhages are black spots that develop on the lens of the eye., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Exudates are small blue dots that gather around the optic nerve.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1026.jpg",
+        "problem": "What are some distinctive characteristics of the anomaly visible in this image? A)Macular holes are small purple rings that encircle the cornea., B)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., C)Cysts are large white masses that form on top of the retina., D)Hemorrhages are black spots that develop on the lens of the eye.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1153.jpg",
+        "problem": "What are the notable characteristics of the abnormality depicted in this image? A)The image indicates a blockage in the urinary tract caused by kidney stones., B)The abnormality in the image is indicative of a tumor in the brain., C)Macular Hole (MH), D)The abnormality in the image is a manifestation of arthritis in the joints.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1075.jpg",
+        "problem": "What are the distinct characteristics associated with the anomaly shown in this image? A)Exudates are small blue dots that gather around the optic nerve., B)Cysts are large white masses that form on top of the retina., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Hemorrhages are black spots that develop on the lens of the eye.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-15208-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)No., B)Yes",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1228.jpg",
+        "problem": "What type of imaging technique is commonly employed to generate this image? A)Optical Coherence Tomography (OCT), B)Positron Emission Tomography (PET), C)Thermography, D)Computed Tomography (CT)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1309.jpg",
+        "problem": "What is the term for the specific anomaly depicted in this picture? A)Retinal detachment, B)Glaucoma, C)Conjunctivitis, D)No abnormality detected (normal)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1106.jpg",
+        "problem": "What specific disorder is depicted in the provided visual? A)Color blindness, B)Corneal abrasion, C)Retinal detachment, D)Diabetic Macular Edema (DME)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1215.jpg",
+        "problem": "What is the depicted anomaly in this image? A)Macular edema, B)Age-related Macular Degeneration (AMD), C)Cataracts, D)Retinal detachment",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1061.jpg",
+        "problem": "What type of imaging is used to obtain this image? A)Optical Coherence Tomography (OCT), B)Mammography, C)Magnetic Resonance Imaging (MRI), D)Ultrasound",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1349.jpg",
+        "problem": "What are some noticeable characteristics of the abnormality observed in this image? A)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack., B)The image displays a skin rash caused by an allergic reaction., C)Macular Hole (MH), D)The abnormality in the image is a manifestation of arthritis in the joints.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1287.jpg",
+        "problem": "What specific abnormality is displayed in this image? A)Retinal detachment, B)No abnormality detected (normal), C)Conjunctivitis, D)Macular degeneration",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1348.jpg",
+        "problem": "What type of medical imaging is employed to obtain this image? A)Optical Coherence Tomography (OCT), B)Computed Tomography (CT), C)Ultrasound, D)Magnetic Resonance Imaging (MRI)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1208.jpg",
+        "problem": "What are some distinct characteristics of the abnormality visible in this image? A)There is a small hole in the macula, which is the central part of the retina., B)The abnormality is characterized by a jagged edge around the macula., C)The image shows a complete absence of the macula., D)The abnormality is a result of a detached retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DME/DME-9066695-1.jpeg",
+        "problem": "What is the particular anomaly captured in this picture? A)Glaucoma, B)Corneal abrasion, C)Diabetic Macular Edema (DME), D)Age-related Macular Degeneration",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1340.jpg",
+        "problem": "What is the specific anomaly depicted in this picture? A)Corneal dystrophy, B)Optic nerve atrophy, C)Drusen, D)Cataracts",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1148.jpg",
+        "problem": "What characteristics can you identify in the abnormality displayed in this image? A)The image shows an abscess in the tonsils due to a bacterial infection., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The image indicates a blockage in the urinary tract caused by kidney stones., D)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1091.jpg",
+        "problem": "What is the term for the particular anomaly depicted in this image? A)Age-related Macular Degeneration (AMD), B)Optic Nerve Atrophy, C)Diabetic Retinopathy, D)Retinal Detachment (RD)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1214.jpg",
+        "problem": "What characteristics can be observed in the abnormality depicted in the provided image? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., C)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., D)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1123.jpg",
+        "problem": "What are some distinctive features of the anomaly exhibited in this image? A)The condition is characterized by the accumulation of fluid in the central retina., B)The condition shown in this image is a result of a genetic mutation in the peripheral retina., C)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., D)The condition depicted in this image is a result of inflammation in the macula.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1162.jpg",
+        "problem": "What are some distinctive characteristics of the abnormality depicted in this image? A)The abnormality in the image is indicative of a tumor in the brain., B)The abnormality seen is a result of nerve damage in the spinal cord., C)The image indicates a blockage in the urinary tract caused by kidney stones., D)Macular Hole (MH)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DRUSEN/DRUSEN-8251771-1.jpeg",
+        "problem": "What is the specific abnormality shown in this oct image? A)Strabismus, B)Uveitis, C)Drusen, D)Diabetic retinopathy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1332.jpg",
+        "problem": "What are the distinct characteristics of the abnormality observed in the image? A)The choroidal neovascularization in the image is actually a normal aging process., B)The abnormality in the image is due to optic nerve atrophy., C)The image shows a normal blood vessel pattern within the retina., D)This is a normal oct image.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1050.jpg",
+        "problem": "What is the diagnosis of the condition represented in this image? A)Diabetic Macular Edema (DME), B)Color blindness, C)Age-related Macular Degeneration, D)Uveitis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1210.jpg",
+        "problem": "What are some noticeable characteristics of the abnormality observed in this image? A)Cysts are large white masses that form on top of the retina., B)Drusen are small yellow deposits that accumulate beneath the retina., C)Nevi are red growths that appear on the sclera of the eye., D)Hemorrhages are black spots that develop on the lens of the eye.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1130.jpg",
+        "problem": "What are the characteristics of the abnormality depicted in this image? A)Macular holes are small purple rings that encircle the cornea., B)Drusen are small yellow deposits that accumulate beneath the retina., C)Hemorrhages are black spots that develop on the lens of the eye., D)Cysts are large white masses that form on top of the retina.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1339.jpg",
+        "problem": "What are some notable characteristics of the abnormality depicted in the image? A)The condition is characterized by the accumulation of fluid in the central retina., B)The abnormality in this image is due to a deficiency of nutrients in the outer retina., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The condition depicted in this image is a result of inflammation in the macula.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1275.jpg",
+        "problem": "What specific characteristics can you identify regarding the irregularity shown in this picture? A)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack., B)The abnormality in the image is a manifestation of arthritis in the joints., C)The image displays a skin rash caused by an allergic reaction., D)The image shows signs of damage to the blood vessels in the retina caused by diabetes.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-172472-11.jpeg",
+        "problem": "Which imaging technique was employed to capture this image? A)Magnetic Resonance Imaging (MRI), B)Ultrasound, C)Computed Tomography (CT), D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1294.jpg",
+        "problem": "What are some distinct features of the anomaly in this image? A)The abnormality in this image is caused by excessive blood flow to the central retina., B)The condition is characterized by the accumulation of fluid in the central retina., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-4464785-1.jpeg",
+        "problem": "What is the corresponding abnormality depicted in this image? A)Retinitis pigmentosa, B)Macular degeneration, C)Uveitis, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1112.jpg",
+        "problem": "What is the name of the medical condition visualized in this image? A)Cataracts, B)Color blindness, C)Diabetic Retinopathy (DR), D)Retinitis pigmentosa",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1285.jpg",
+        "problem": "What is the name of the abnormality revealed in this image? A)Diabetic Retinopathy (DR), B)Cataracts, C)Corneal ulcer, D)Retinal detachment",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1204.jpg",
+        "problem": "What is the precise abnormality observed in this image? A)Corneal ulcer, B)Choroidal Neovascularization (CNV), C)Retinal detachment, D)Glaucoma",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1243.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Cataracts, B)Conjunctivitis, C)Macular degeneration, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1143.jpg",
+        "problem": "What are some prominent characteristics of the abnormality depicted in this image? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., C)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., D)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1055.jpg",
+        "problem": "What is the anomaly depicted in this picture? A)Retinitis pigmentosa, B)Diabetic retinopathy, C)Central Serous Retinopathy (CSR), D)Retinal detachment",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CNV/cnv_test_1232.jpg",
+        "problem": "Does this image show any presence of abnormality? A)The abnormality in this image is insignificant., B)The image shows multiple abnormalities., C)Choroidal Neovascularization (CNV), D)The image does not provide enough information to determine if there is an abnormality.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1330.jpg",
+        "problem": "What is the diagnosis of the abnormality depicted in this image? A)Macular degeneration, B)Retinitis pigmentosa, C)Diabetic retinopathy, D)Central Serous Retinopathy (CSR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1273.jpg",
+        "problem": "What is the name of the disorder depicted in this image? A)Retinal detachment, B)Cataracts, C)Color blindness, D)Diabetic Retinopathy (DR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1200.jpg",
+        "problem": "What are the defining features of the abnormality observed in this image? A)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., B)The abnormality in this image is due to a deficiency of nutrients in the outer retina., C)The image shows signs of damage to the blood vessels in the retina caused by diabetes., D)The abnormality in this image is caused by excessive blood flow to the central retina.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-557437-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)Yes, B)No.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1316.jpg",
+        "problem": "What modality is employed to produce this image? A)Fluoroscopy, B)Positron Emission Tomography (PET), C)Electroencephalography (EEG), D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1254.jpg",
+        "problem": "What are the characteristic features of the abnormality observed in this image? A)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., B)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., C)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., D)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1085.jpg",
+        "problem": "What are some characteristic features of the pathology seen in this image? A)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., B)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1213.jpg",
+        "problem": "What are some distinctive characteristics of the abnormality observed in this image? A)Drusen are small yellow deposits that accumulate beneath the retina., B)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., C)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration., D)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1027.jpg",
+        "problem": "What is the particular abnormality depicted in the provided image? A)Conjunctivitis, B)Uveitis, C)Cataracts, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1231.jpg",
+        "problem": "What is the specific imaging technique utilized to obtain this image? A)Fluoroscopy, B)Ultrasound, C)Computed Tomography (CT), D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1036.jpg",
+        "problem": "What is the term for the specific abnormality that can be observed in this image? A)Diabetic Retinopathy (DR), B)Optic nerve atrophy, C)Corneal ulcer, D)Conjunctivitis",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1315.jpg",
+        "problem": "What key characteristics can you identify of the anomaly shown in this photograph? A)The image depicts a cataract, evidenced by the clouding of the lens., B)The image shows an enlarged optic nerve caused by glaucoma., C)The condition is characterized by the accumulation of fluid in the central retina., D)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1156.jpg",
+        "problem": "What can you tell me about the characteristics of the anomaly captured in this image? A)The abnormality is characterized by a jagged edge around the macula., B)The macula appears enlarged and swollen., C)The image shows a complete absence of the macula., D)There is a small hole in the macula, which is the central part of the retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-3108564-1.jpeg",
+        "problem": "What imaging technique was utilized to obtain this image? A)Positron Emission Tomography (PET), B)Ultrasound, C)Optical Coherence Tomography (OCT), D)Magnetic Resonance Imaging (MRI)",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1130.jpg",
+        "problem": "What can be observed as the specific anomaly in the image? A)Corneal ulcer, B)Optic nerve atrophy, C)Conjunctivitis, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1017.jpg",
+        "problem": "What are some distinctive features of the abnormality observed in this image? A)The image displays inflammation in the lungs caused by a respiratory infection., B)The image shows an abscess in the tonsils due to a bacterial infection., C)The abnormality seen is a result of nerve damage in the spinal cord., D)The image shows signs of damage to the blood vessels in the retina caused by diabetes.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1074.jpg",
+        "problem": "What is the medical condition displayed in this image? A)Diabetic Retinopathy (DR), B)Age-related macular degeneration (AMD), C)Astigmatism, D)Corneal ulcer",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DME/DME-6090983-1.jpeg",
+        "problem": "What is the name of the particular anomaly depicted in this image? A)Diabetic Retinopathy, B)Diabetic Macular Edema (DME), C)Optic neuritis, D)Glaucoma",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-395557-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)No., B)Yes",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1240.jpg",
+        "problem": "What are the distinguishing features of the irregularity seen in this image? A)The image shows signs of damage to the blood vessels in the retina caused by diabetes., B)The abnormality in this image is caused by excessive blood flow to the central retina., C)The abnormality in this image is due to a deficiency of nutrients in the outer retina., D)The condition depicted in this image is a result of inflammation in the macula.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1216.jpg",
+        "problem": "What can be observed about the abnormality present in the image? A)The image shows a normal blood vessel pattern within the retina., B)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina., C)The abnormality in the image is due to optic nerve atrophy., D)The abnormality in the image is a result of retinal detachment.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/NORMAL/NORMAL-2973935-1.jpeg",
+        "problem": "Is there any abnormality present in this oct image? A)No., B)Yes",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1318.jpg",
+        "problem": "What is the particular irregularity depicted in this image? A)Astigmatism, B)Color blindness, C)Glaucoma, D)Diabetic Retinopathy (DR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DME/DME-5497895-1.jpeg",
+        "problem": "What is the specific abnormality shown in this image? A)Diabetic Retinopathy, B)Diabetic Macular Edema (DME), C)Corneal abrasion, D)Uveitis",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1275.jpg",
+        "problem": "What is the defining characteristic of the abnormality seen in this image? A)The condition depicted in this image is a result of inflammation in the macula., B)The abnormality in this image is caused by excessive blood flow to the central retina., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The image shows signs of damage to the blood vessels in the retina caused by diabetes.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1071.jpg",
+        "problem": "What can be observed about the abnormality in this image? A)The abnormality in the image is indicative of a tumor in the brain., B)The abnormality seen is a result of a genetic disorder affecting the liver., C)The image shows signs of damage to the blood vessels in the retina caused by diabetes., D)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1298.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Macular degeneration, B)No abnormality detected (normal), C)Diabetic retinopathy, D)Optic nerve atrophy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1098.jpg",
+        "problem": "What is the name of the specific abnormality depicted in the provided image? A)Corneal ulcer, B)Central Serous Retinopathy (CSR), C)Conjunctivitis, D)Color blindness",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-2438783-1.jpeg",
+        "problem": "What is the name of the particular anomaly demonstrated in this image? A)Macular degeneration, B)Retinitis pigmentosa, C)Corneal ulcer, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1112.jpg",
+        "problem": "What are the distinguishing characteristics of the anomaly depicted in this image? A)Exudates are small blue dots that gather around the optic nerve., B)Macular holes are small purple rings that encircle the cornea., C)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., D)Nevi are red growths that appear on the sclera of the eye.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1111.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Choroidal Neovascularization (CNV), B)Cataracts, C)Uveitis, D)Retinal detachment",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1139.jpg",
+        "problem": "What specific type of imaging technology is utilized to acquire this image? A)Endoscopy, B)X-ray, C)Ultrasound, D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1232.jpg",
+        "problem": "What are some discernible characteristics of the anomaly captured in this image? A)Drusen are small yellow deposits that accumulate beneath the retina., B)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., C)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., D)Retinal detachment: Retinal detachment occurs when the retina peels away from its underlying layer of support tissues. It can cause vision loss, but it is not related to age-related macular degeneration.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1144.jpg",
+        "problem": "Identify the pathological condition depicted in this photograph. A)Optic nerve atrophy, B)Drusen, C)Retinal detachment, D)Papilledema",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1225.jpg",
+        "problem": "Which imaging technique was utilized to capture this image? A)Optical Coherence Tomography (OCT), B)Fluoroscopy, C)Ultrasound, D)Electroencephalography (EEG)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1233.jpg",
+        "problem": "What is the name of the specific abnormality seen in the depicted image? A)Retinal detachment, B)Optic nerve atrophy, C)Macular degeneration, D)Choroidal Neovascularization (CNV)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1038.jpg",
+        "problem": "What noticeable characteristics can be observed in the anomaly depicted in this image? A)The image shows an enlarged optic nerve caused by glaucoma., B)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., C)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., D)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1311.jpg",
+        "problem": "What are some notable characteristics of the abnormality observed in this image? A)The image displays a skin rash caused by an allergic reaction., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The image indicates a blockage in the urinary tract caused by kidney stones., D)The abnormality in the image is indicative of a blockage in the coronary arteries resulting in a heart attack.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1218.jpg",
+        "problem": "What does this image depict in terms of abnormality? A)Color blindness, B)Corneal ulcer, C)Macular Hole (MH), D)Optic neuritis",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1155.jpg",
+        "problem": "What is the particular anomaly depicted in this image? A)Optic nerve atrophy, B)Diabetic Retinopathy (DR), C)Retinitis pigmentosa, D)Corneal ulcer",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1049.jpg",
+        "problem": "What characteristics can you identify in the depicted abnormality? A)The condition depicted in this image is a result of inflammation in the macula., B)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., C)The abnormality in this image is due to a deficiency of nutrients in the outer retina., D)The condition is characterized by the accumulation of fluid in the central retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1042.jpg",
+        "problem": "What are the distinguishing features of the anomaly depicted in this image? A)The abnormality in this image is caused by excessive blood flow to the central retina., B)The condition is characterized by the accumulation of fluid in the central retina., C)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., D)The condition shown in this image is a result of a genetic mutation in the peripheral retina.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1173.jpg",
+        "problem": "What are some notable characteristics of the abnormality visible in this image? A)The image reveals a fracture in the femur bone., B)The abnormality in the image is a manifestation of arthritis in the joints., C)The image shows an abscess in the tonsils due to a bacterial infection., D)Macular Hole (MH)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1164.jpg",
+        "problem": "What is the name of the particular abnormality depicted in this visual representation? A)Macular degeneration, B)Cataracts, C)Diabetic Retinopathy (DR), D)Color blindness",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1019.jpg",
+        "problem": "What type of imaging technique is employed to obtain this particular image? A)Optical Coherence Tomography (OCT), B)X-ray, C)Positron Emission Tomography (PET), D)Magnetic Resonance Imaging (MRI)",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1027.jpg",
+        "problem": "What does this image indicate in terms of abnormalities? A)Macular Hole (MH), B)Optic neuritis, C)Color blindness, D)Strabismus",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1213.jpg",
+        "problem": "Is there any abnormality evident in this image? A)The findings in this image are inconclusive., B)The image does not provide enough information to determine if there is an abnormality., C)No abnormality detected (normal), D)There is a significant abnormality present in this image.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1218.jpg",
+        "problem": "What modality of imaging is utilized to capture this image? A)Fluoroscopy, B)Thermography, C)Optical Coherence Tomography (OCT), D)Endoscopy",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/NORMAL/normal_val_1016.jpg",
+        "problem": "Is there any indication of anomaly in this image? A)The image indicates a potential abnormality that requires further investigation., B)No abnormality detected (normal), C)There is a significant abnormality present in this image., D)The image reveals a minor abnormality.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1289.jpg",
+        "problem": "What does this image indicate in terms of abnormality? A)Cataract, B)Retinal Detachment (RD), C)Age-related Macular Degeneration (AMD), D)Glaucoma",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-4907724-1.jpeg",
+        "problem": "Which specific imaging technique was utilized for the acquisition of this image? A)Positron Emission Tomography (PET), B)Thermography, C)Optical Coherence Tomography (OCT), D)Ultrasound",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/DME/DME-6716735-2.jpeg",
+        "problem": "What imaging modality was used to capture this image? A)Nuclear medicine scan, B)Positron Emission Tomography (PET), C)X-ray, D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1069.jpg",
+        "problem": "What are some distinctive features of the abnormality visible in this image? A)The abnormality in this image is caused by excessive blood flow to the central retina., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve., D)The condition depicted in this image is a result of inflammation in the macula.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1208.jpg",
+        "problem": "Identify the pathological condition depicted in the photograph. A)Diabetic Retinopathy, B)Optic Nerve Atrophy, C)Macular Hole (MH), D)Retinal Detachment (RD)",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DR/dr_test_1153.jpg",
+        "problem": "What is the condition specifically indicated in the displayed image? A)Macular degeneration, B)Diabetic Retinopathy (DR), C)Diabetic retinopathy, D)Retinitis pigmentosa",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1057.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Optic neuritis, B)Diabetic Retinopathy, C)Corneal abrasion, D)Central Serous Retinopathy (CSR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1029.jpg",
+        "problem": "What are the notable characteristics observed in this image that indicate the presence of an abnormality? A)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., B)The condition is characterized by the accumulation of fluid in the central retina., C)The image reveals a corneal ulcer, indicated by the open sore on the cornea., D)The image shows an enlarged optic nerve caused by glaucoma.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/OCT & X-Ray 2017/test/CNV/CNV-3847391-1.jpeg",
+        "problem": "What kind of imaging modality was utilized for this image to be obtained? A)Optical Coherence Tomography (OCT), B)Magnetic Resonance Imaging (MRI), C)Thermography, D)Ultrasound",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1317.jpg",
+        "problem": "What are some notable characteristics of the abnormality visible in this image? A)Macular holes are small purple rings that encircle the cornea., B)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., C)Exudates are small blue dots that gather around the optic nerve., D)Nevi are red growths that appear on the sclera of the eye.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1013.jpg",
+        "problem": "What are the characteristics of the abnormality depicted in this image? A)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., B)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., C)Glaucoma: Glaucoma is a condition that damages the optic nerve, which can cause peripheral vision loss. It is not directly related to the macula and is distinct from age-related macular degeneration., D)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DME/dme_val_1049.jpg",
+        "problem": "What is the precise abnormality observed in the image? A)Diabetic Macular Edema (DME), B)Diabetic Retinopathy, C)Cataracts, D)Corneal abrasion",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1235.jpg",
+        "problem": "What is the defining feature of the abnormality observed in this image? A)The abnormality in this image is due to a deficiency of nutrients in the outer retina., B)The condition is characterized by the accumulation of fluid in the central retina., C)The condition shown in this image is a result of a genetic mutation in the peripheral retina., D)The abnormality in this image is caused by a blockage of blood vessels in the optic nerve.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1287.jpg",
+        "problem": "What are the characteristics of the abnormality seen in the image? A)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina., B)The choroidal neovascularization in the image is actually a normal aging process., C)The abnormality in the image is due to optic nerve atrophy., D)The image displays an example of normal retinal pigmentation.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1003.jpg",
+        "problem": "What is the name of the abnormality evident in the image? A)Color blindness, B)Diabetic Retinopathy (DR), C)Cataracts, D)Astigmatism",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/MH/mh_val_1022.jpg",
+        "problem": "What is the particular pathology depicted in the provided picture? A)Macular Hole (MH), B)Optic Nerve Atrophy, C)Glaucoma, D)Cataract",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/MH/mh_test_1231.jpg",
+        "problem": "What specific characteristics of the anomaly in this image can you identify? A)The abnormality seen is a result of nerve damage in the spinal cord., B)The abnormality in the image is a manifestation of arthritis in the joints., C)The abnormality seen is a result of a genetic disorder affecting the liver., D)Macular Hole (MH)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1025.jpg",
+        "problem": "What specific type of imaging technology is utilized to obtain this particular image? A)Thermography, B)Ultrasound, C)Mammography, D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1338.jpg",
+        "problem": "What are some distinctive characteristics of the anomaly in this picture? A)Cysts are large white masses that form on top of the retina., B)Macular holes are small purple rings that encircle the cornea., C)Drusen are small yellow deposits that accumulate beneath the retina., D)Nevi are red growths that appear on the sclera of the eye.",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1070.jpg",
+        "problem": "What can you tell me about the abnormality seen in this image? A)The abnormality in the image is a retinal detachment, indicated by the separation of the retina from the underlying tissue., B)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva., C)The image shows an enlarged optic nerve caused by glaucoma., D)The condition is characterized by the accumulation of fluid in the central retina.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1236.jpg",
+        "problem": "What are the characteristics of the abnormality seen in this image? A)Hemorrhages are black spots that develop on the lens of the eye., B)The image displays swelling and fluid accumulation in the macula due to Diabetic Macular Edema (DME)., C)Cysts are large white masses that form on top of the retina., D)Macular holes are small purple rings that encircle the cornea.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1203.jpg",
+        "problem": "What type of scan is performed to obtain this image? A)Mammography, B)Ultrasound, C)X-ray, D)Optical Coherence Tomography (OCT)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/CSR/csr_test_1092.jpg",
+        "problem": "What are the characteristics of the abnormality evident in this image? A)The image reveals a corneal ulcer, indicated by the open sore on the cornea., B)The condition is characterized by the accumulation of fluid in the central retina., C)The image shows an enlarged optic nerve caused by glaucoma., D)The abnormality in the image is a subconjunctival hemorrhage, characterized by the presence of blood under the conjunctiva.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/AMD/amd_test_1069.jpg",
+        "problem": "What are the identifiable characteristics of the abnormality observed in this image? A)The abnormality is a result of a detached retina., B)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field., C)There is a dark spot in the periphery of the retina., D)The abnormality is characterized by a jagged edge around the macula.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1137.jpg",
+        "problem": "What method of imaging is employed to obtain this image? A)Mammography, B)Positron Emission Tomography (PET), C)Optical Coherence Tomography (OCT), D)X-ray",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1097.jpg",
+        "problem": "Which imaging technique is employed to obtain this picture? A)Optical Coherence Tomography (OCT), B)Fluoroscopy, C)X-ray, D)Endoscopy",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1250.jpg",
+        "problem": "What can you tell me about the characteristics of the anomaly seen in this image? A)Hemorrhages are black spots that develop on the lens of the eye., B)Drusen are small yellow deposits that accumulate beneath the retina., C)Macular holes are small purple rings that encircle the cornea., D)Exudates are small blue dots that gather around the optic nerve.",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CSR/csr_val_1167.jpg",
+        "problem": "What are some distinguished features of the anomaly captured in this image? A)The condition is characterized by the accumulation of fluid in the central retina., B)The abnormality in this image is caused by excessive blood flow to the central retina., C)The abnormality in this image is due to a deficiency of nutrients in the outer retina., D)The condition shown in this image is a result of a genetic mutation in the peripheral retina.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1005.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Diabetic Macular Edema (DME), B)Glaucoma, C)Papilledema, D)Retinal detachment",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1195.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Retinal detachment, B)Drusen, C)Papilledema, D)Glaucoma",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/CNV/cnv_val_1246.jpg",
+        "problem": "What characteristics are observed in the abnormality present in this image? A)The choroidal neovascularization appears as abnormal blood vessels growing beneath the retina., B)The image shows a normal blood vessel pattern within the retina., C)The choroidal neovascularization in the image is actually a normal aging process., D)The abnormality in the image is due to optic nerve atrophy.",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DRUSEN/drusen_val_1207.jpg",
+        "problem": "What type of imaging is utilized to obtain this picture? A)Positron Emission Tomography (PET), B)Ultrasound, C)Optical Coherence Tomography (OCT), D)Mammography",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DME/dme_test_1085.jpg",
+        "problem": "What is the name of the specific abnormality depicted in this image? A)Cataracts, B)Diabetic Macular Edema (DME), C)Macular degeneration, D)Diabetic retinopathy",
+        "solution": "<answer> B </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1041.jpg",
+        "problem": "What specific condition does this image depict? A)Corneal ulcer, B)Macular degeneration, C)No abnormality detected (normal), D)Retinal detachment",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1311.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Astigmatism, B)Optic neuritis, C)Strabismus, D)Diabetic Retinopathy (DR)",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1276.jpg",
+        "problem": "What is the name of the specific anomaly visible in this image? A)No abnormality detected (normal), B)Glaucoma, C)Diabetic retinopathy, D)Retinitis pigmentosa",
+        "solution": "<answer> A </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/DRUSEN/drusen_test_1158.jpg",
+        "problem": "What is the specific abnormality shown in this image? A)Optic neuritis, B)Glaucoma, C)Drusen, D)Color blindness",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/test/NORMAL/normal_test_1141.jpg",
+        "problem": "What is the condition specifically demonstrated in this image? A)Retinitis pigmentosa, B)Macular degeneration, C)No abnormality detected (normal), D)Corneal ulcer",
+        "solution": "<answer> C </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/AMD/amd_val_1065.jpg",
+        "problem": "What are some notable characteristics of the abnormality depicted in this image? A)Amblyopia: Amblyopia, also known as lazy eye, occurs when the brain and the eye do not work together correctly, leading to reduced vision in one eye. It is not directly related to the macula and is unrelated to age-related macular degeneration., B)Diabetic retinopathy: Diabetic retinopathy is a complication of diabetes that affects the blood vessels in the retina. It can cause vision loss, but it is not specific to the macula and is different from age-related macular degeneration., C)Cataracts: Cataracts occur when the lens of the eye becomes cloudy, leading to blurry vision. While it can cause vision loss, it is not specific to the macula and is unrelated to age-related macular degeneration., D)Age-related Macular Degeneration (AMD) causes progressive damage to the macula, leading to vision loss in the center of the visual field.",
+        "solution": "<answer> D </answer>"
+    },
+    {
+        "image": "Images/Retinal OCT-C8/val/DR/dr_val_1112.jpg",
+        "problem": "Can you describe any notable attributes of the abnormality in this image? A)The abnormality seen is a result of nerve damage in the spinal cord., B)The image shows signs of damage to the blood vessels in the retina caused by diabetes., C)The abnormality seen is a result of a genetic disorder affecting the liver., D)The image displays inflammation in the lungs caused by a respiratory infection.",
+        "solution": "<answer> B </answer>"
+    }
+]

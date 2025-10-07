@@ -1,0 +1,35 @@
+{
+  "os":  "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python":  "CPython 3.10.18",
+  "startedAt":  "2025-10-06T20:04:41.946270Z",
+  "program":  "/mnt/c/Users/121js/OneDrive/Desktop/UCF/PhD_Research/5Group_Project_CTML/old_code/testing_trl.ipynb",
+  "codePath":  "testing_trl.ipynb",
+  "codePathLocal":  "testing_trl.ipynb",
+  "email":  "121jsingh@gmail.com",
+  "root":  "/mnt/c/Users/121js/OneDrive/Desktop/UCF/PhD_Research/5Group_Project_CTML/old_code",
+  "host":  "DarthCoder",
+  "executable":  "/home/darthcoder/miniconda3/envs/sophia/bin/python",
+  "cpu_count":  16,
+  "cpu_count_logical":  32,
+  "gpu":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "1081101176832",
+      "used":  "376332656640"
+    }
+  },
+  "memory":  {
+    "total":  "33508110336"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal":  "8585740288",
+      "architecture":  "Ada",
+      "uuid":  "GPU-6cc92021-06e3-fbc0-c1da-e225c044b2d1"
+    }
+  ],
+  "cudaVersion":  "13.0",
+  "writerId":  "lsrs06zzk96p505ywfkv1xx9763vtrk2"
+}

@@ -1,0 +1,18 @@
+# Ignore dataset / large external folders
+GMAI___OmniMedVQA/
+Med-R1-repo/
+Med-R1-repo.zip
+Inad Alqurashi - Group_project - Shortcut.lnk
+
+# Common Python ignores
+Splits/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+*.DS_Store
+
+# Virtual envs
+.venv/
+env/

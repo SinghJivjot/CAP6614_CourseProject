@@ -1,0 +1,7 @@
+{"time":"2025-10-06T16:01:30.047623965-04:00","level":"INFO","msg":"stream: starting","core version":"0.22.1"}
+{"time":"2025-10-06T16:01:30.51696243-04:00","level":"INFO","msg":"stream: created new stream","id":"nabcwtw0"}
+{"time":"2025-10-06T16:01:30.517463393-04:00","level":"INFO","msg":"handler: started","stream_id":"nabcwtw0"}
+{"time":"2025-10-06T16:01:30.538068129-04:00","level":"INFO","msg":"stream: started","id":"nabcwtw0"}
+{"time":"2025-10-06T16:01:30.538554331-04:00","level":"INFO","msg":"sender: started","stream_id":"nabcwtw0"}
+{"time":"2025-10-06T16:01:30.538551265-04:00","level":"INFO","msg":"writer: started","stream_id":"nabcwtw0"}
+{"time":"2025-10-06T16:02:16.065829772-04:00","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
